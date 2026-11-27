@@ -1,12 +1,4 @@
-
-"""
-ChatBox AI - Streamlit Chatbot
-Author  : Krishna Verma
-Roll No : 202410101150014
-Course  : B.Tech CS (DS + AI)
-College : SRMU (Shri Ramswaroop Memorial University)
-
-Run: python -m streamlit run chatbot.py
+thon -m streamlit run chatbot.py
 """
 
 import json
